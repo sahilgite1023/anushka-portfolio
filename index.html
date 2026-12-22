@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Anushka Shinde — AI/ML &amp; Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Anushka Shinde — MCA student and AI/ML &amp; Full-Stack Developer from Nashik. Built production RAG chatbots, multi-agent AI research platforms, and full-stack systems using Python, LangChain, LangGraph, FastAPI, and AWS.">
+  <meta name="keywords" content="Anushka Shinde, AI Engineer, ML Developer, Full Stack Developer, Nashik, MCA, LangChain, LangGraph, RAG, FastAPI, Python, AWS, Portfolio">
+  <meta property="og:title" content="Anushka Shinde — AI/ML &amp; Full-Stack Developer">
+  <meta property="og:description" content="MCA student with hands-on experience in AI/ML, RAG chatbots, multi-agent systems, and full-stack web engineering.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%20%220%22%20%22100%22%20%22100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Top System & Ticker Utility Bar -->
+  <aside class="top-system-bar" aria-label="System status bar">
+    <div class="system-ticker-marquee">
+      <div class="system-ticker-item">
+        <span class="pulse-dot"></span> <span>SYS.STATUS: OPEN TO AI &amp; SOFTWARE DEV ROLES</span>
+      </div>
+      <div class="system-ticker-item">
+        <span>📍 LOCATION: NASHIK, MAHARASHTRA, INDIA [20.00°N, 73.78°E]</span>
+      </div>
+      <div class="system-ticker-item">
+        <span>🎓 EDUCATION: MCA @ K.K. WAGH (2025–2027) • BCA CGPA 8.32</span>
+      </div>
+      <div class="system-ticker-item">
+        <span>⚡ TECH: PYTHON • LANGCHAIN • LANGGRAPH • RAG • FASTAPI • AWS</span>
+      </div>
+      <div class="system-ticker-item">
+        <span class="pulse-dot"></span> <span>SYS.STATUS: OPEN TO AI &amp; SOFTWARE DEV ROLES</span>
+      </div>
+    </div>
+
+    <div class="system-actions">
+      <span id="liveClock" style="font-weight:700; color:var(--accent-yellow);">13:20:00 IST</span>
+      <button class="system-btn" id="audioToggleBtn" title="Toggle cute sound effects">
+        <span>🔇</span> SOUND: OFF
+      </button>
+      <button class="system-btn" id="themeToggleBtn" title="Switch theme">
+        <span>🎨</span> ☀️ LIGHT
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Swiss Header Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-badge" id="brandLogo">
+        <span>ANUSHKA SHINDE</span>
+        <span class="brand-stamp">AI.DEV</span>
+      </a>
+
+      <button
+        class="mobile-nav-toggle"
+        id="mobileNavToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </span>
+        <span class="mobile-nav-label">MENU</span>
+      </button>
+
+      <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <div class="mobile-drawer-header">
+          <span class="drawer-title">NAVIGATION</span>
+          <span class="drawer-stamp">SYS.05</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link active">
+              <span class="nav-idx">[01]</span>
+              <span>OVERVIEW</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">
+              <span class="nav-idx">[02]</span>
+              <span>ABOUT &amp; EXP</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="projects.html" class="nav-link">
+              <span class="nav-idx">[03]</span>
+              <span>PROJECTS</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="achievements.html" class="nav-link">
+              <span class="nav-idx">[04]</span>
+              <span>ACHIEVEMENTS</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">
+              <span class="nav-idx">[05]</span>
+              <span>CONTACT</span>
+            </a>
+          </li>
+        </ul>
+        <div class="mobile-drawer-controls" aria-label="System controls">
+          <div class="drawer-clock-row">
+            <span class="drawer-clock-label">NASHIK TIME</span>
+            <span id="mobileLiveClock" class="drawer-clock-value">13:20:00 IST</span>
+          </div>
+          <div class="drawer-control-btns">
+            <button type="button" class="system-btn drawer-control-btn" id="mobileAudioToggleBtn" title="Toggle cute sound effects">
+              <span>🔇</span> SOUND: OFF
+            </button>
+            <button type="button" class="system-btn drawer-control-btn" id="mobileThemeToggleBtn" title="Switch theme">
+              <span>🎨</span> ☀️ LIGHT
+            </button>
+          </div>
+        </div>
+        <div class="mobile-drawer-footer">
+          <a href="contact.html" class="cta-button drawer-cta-btn">
+            <span>(◕‿◕)</span> HIRE ME
+          </a>
+          <div class="drawer-meta-note">NASHIK, IN // READY FOR ROLES</div>
+        </div>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="contact.html" class="cta-button" id="navHireMeBtn">
+          <span>(◕‿◕)</span> HIRE ME
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-wrapper">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Hero Text Column -->
+          <div class="hero-content-col">
+            <div class="hero-badge-tag">
+              <span>●</span> AI / ML ENGINEER // FULL-STACK DEVELOPER
+            </div>
+
+            <div class="mobile-open-badge">
+              <span class="pulse-dot"></span>
+              <span>OPEN TO WORK</span>
+            </div>
+
+            <p class="mobile-hero-greeting">Hi, I'm <strong>Anushka Shinde</strong></p>
+
+            <h1 class="hero-headline">
+              <span class="hero-headline-desktop">BUILDING <span class="highlight-pink">INTELLIGENT</span> &amp; SCALABLE <span class="highlight-mint">AI SOFTWARE</span>.</span>
+              <span class="hero-headline-mobile">AI &amp; FULL STACK <span class="highlight-mint">DEVELOPER</span></span>
+            </h1>
+
+            <p class="hero-description">
+              <span class="hero-desc-desktop">Hello! I'm <strong>Anushka Shinde</strong>, an MCA student at <strong>K.K. Wagh College of Engineering and Research, Nashik</strong> (BCA CGPA 8.32). I build production-ready RAG chatbots, multi-agent AI research platforms, and full-stack applications using Python, LangChain, LangGraph, FastAPI, and AWS.</span>
+              <span class="hero-desc-mobile">MCA student with hands-on AI/ML and full-stack experience. Built a production-ready RAG chatbot and a multi-agent AI research platform using Python, LangChain, LangGraph, and FastAPI.</span>
+            </p>
+
+            <div class="hero-actions-row hero-actions-desktop">
+              <a href="projects.html" class="btn-primary" id="heroExploreProjectsBtn">
+                <span>🚀</span> EXPLORE MY WORK
+              </a>
+              <a href="assets/Anushka_Shinde_Resume.html" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="heroViewResumeBtn">
+                <span>📄</span> VIEW RESUME
+              </a>
+              <button class="btn-secondary" onclick="window.copyText('anushkashinde1504@gmail.com', 'Anushka\'s Email')" id="heroCopyEmailBtn">
+                <span>📋</span> COPY EMAIL
+              </button>
+            </div>
+
+            <div class="hero-actions-mobile">
+              <a href="projects.html" class="btn-primary mobile-cta-btn" id="mobileExploreProjectsBtn">
+                <span>🚀</span> Explore Work
+              </a>
+              <a href="assets/Anushka_Shinde_Resume.html" download="Anushka_Shinde_Resume.html" class="btn-secondary mobile-cta-btn" id="mobileDownloadResumeBtn">
+                <span>📄</span> Download Resume
+              </a>
+            </div>
+
+            <div class="mobile-hero-socials" aria-label="Social links">
+              <a href="https://github.com/anushkashinde7188" target="_blank" rel="noopener noreferrer" class="mobile-social-icon" aria-label="GitHub profile" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/anushkashinde15/" target="_blank" rel="noopener noreferrer" class="mobile-social-icon" aria-label="LinkedIn profile" title="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+              </a>
+              <a href="mailto:anushkashinde1504@gmail.com" class="mobile-social-icon" aria-label="Email Anushka Shinde" title="Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><path d="M2 6l10 7 10-7"/></svg>
+              </a>
+            </div>
+
+            <div class="hero-tag-pills">
+              <span class="pill-label">STACK:</span>
+              <span class="tag-pill" style="background:var(--accent-yellow-light);">Python</span>
+              <span class="tag-pill" style="background:var(--accent-mint-light);">LangChain</span>
+              <span class="tag-pill" style="background:var(--accent-pink-light);">LangGraph</span>
+              <span class="tag-pill" style="background:var(--accent-purple-light);">FastAPI</span>
+              <span class="tag-pill" style="background:var(--accent-cyan-light);">ChromaDB</span>
+              <span class="tag-pill" style="background:var(--accent-orange-light);">Streamlit</span>
+              <span class="tag-pill">AWS</span>
+            </div>
+          </div>
+
+          <!-- Hero Avatar & Badges Column -->
+          <div class="hero-avatar-box">
+            <div class="avatar-frame">
+              <div class="card-header-bar">
+                <div class="window-dots">
+                  <span class="window-dot red"></span>
+                  <span class="window-dot yellow"></span>
+                  <span class="window-dot green"></span>
+                </div>
+                <span>ANUSHKA_AVATAR.SYS [VER 2.6]</span>
+              </div>
+              <div class="avatar-media-box">
+                <!-- Floating Cute Neo-Brutalist Badges -->
+                <div class="floating-sticker sticker-1" title="Drag me!">
+                  (◕‿◕✿) AI &amp; FULL STACK
+                </div>
+                <div class="floating-sticker sticker-3" title="Drag me!">
+                  ⚡ RAG &amp; MULTI-AGENT
+                </div>
+                <div class="floating-sticker sticker-2" title="Drag me!">
+                  📄 IRJMETS PUBLISHED
+                </div>
+                <div class="avatar-image-wrap">
+                  <img src="assets/images/anushka_avatar.jpg" alt="Portrait of Anushka Shinde" width="600" height="600" loading="eager">
+                </div>
+              </div>
+              <div class="avatar-footer-meta">
+                <div>
+                  <div class="meta-title">Anushka Shinde</div>
+                  <div class="meta-subtitle">MCA Candidate @ K.K. Wagh, Nashik</div>
+                </div>
+                <div style="text-align:right;">
+                  <span style="background:var(--accent-mint); font-size:0.72rem; padding:3px 8px; font-weight:800; border:1px solid #121316;">
+                    BCA 8.32 CGPA
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4-Block Swiss Modular Stats Strip -->
+        <div class="stats-strip-grid">
+          <div class="stat-block yellow">
+            <div>
+              <div class="stat-number">8.32</div>
+              <div class="stat-label">BCA CGPA</div>
+            </div>
+            <div class="stat-subtext">Sandip Univ (2022–2025) • MCA @ K.K. Wagh</div>
+          </div>
+
+          <div class="stat-block pink">
+            <div>
+              <div class="stat-number">05+</div>
+              <div class="stat-label">Hackathons &amp; Events</div>
+            </div>
+            <div class="stat-subtext">NASA Space Apps, InitHacks, SunHacks</div>
+          </div>
+
+          <div class="stat-block purple">
+            <div>
+              <div class="stat-number">2x</div>
+              <div class="stat-label">Poster Winner</div>
+            </div>
+            <div class="stat-subtext">Plus IRJMETS Research Paper &amp; ASCEND Head</div>
+          </div>
+
+          <div class="stat-block mint">
+            <div>
+              <div class="stat-number">07</div>
+              <div class="stat-label">Industry Certs</div>
+            </div>
+            <div class="stat-subtext">AWS, Deloitte, Google UI/UX, TechSaksham</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MOBILE TECH STACK SECTION (Below Hero) -->
+    <section class="mobile-stack-section" aria-label="Core Technology Stack">
+      <div class="container">
+        <div class="mobile-stack-card">
+          <div class="mobile-stack-header">
+            <span class="mobile-stack-title">[TECH STACK]</span>
+            <a href="about.html" class="mobile-stack-about-link">Education &amp; Bio →</a>
+          </div>
+          <div class="mobile-stack-pills">
+            <span class="tag-pill" style="background:var(--accent-yellow-light);">Python</span>
+            <span class="tag-pill" style="background:var(--accent-mint-light);">LangChain</span>
+            <span class="tag-pill" style="background:var(--accent-pink-light);">LangGraph</span>
+            <span class="tag-pill" style="background:var(--accent-purple-light);">FastAPI</span>
+            <span class="tag-pill" style="background:var(--accent-cyan-light);">ChromaDB</span>
+            <span class="tag-pill" style="background:var(--accent-orange-light);">SQL</span>
+            <span class="tag-pill">AWS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE RETRO TERMINAL SECTION -->
+    <section class="section-spacing" style="background: var(--bg-secondary); border-top: var(--border-width) solid var(--border-color); border-bottom: var(--border-width) solid var(--border-color);">
+      <div class="container">
+        
+        <div class="section-header">
+          <div>
+            <div class="section-label">
+              <span>[01.A]</span> INTERACTIVE SYSTEM SHELL
+            </div>
+            <h2 class="section-title">RETRO DEV TERMINAL</h2>
+          </div>
+          <div class="section-meta-tag">
+            STATUS: READY FOR COMMANDS
+          </div>
+        </div>
+
+        <div class="brutal-terminal">
+          <div class="terminal-header">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span class="terminal-title">bash — anushka@portfolio:~ (Interactive CLI)</span>
+            </div>
+            <span style="font-size:0.75rem; color:#A0A5B5;">v2.6-stable</span>
+          </div>
+
+          <div class="terminal-body" id="terminalOutput">
+            <div style="color:var(--accent-yellow); margin-bottom:12px;">
+              ⚡ WELCOME TO ANUSHKA SHINDE'S INTERACTIVE CONSOLE v2.6.0
+            </div>
+            <div style="color:#C4B5FD; margin-bottom:12px;">
+              Type any command or click the shortcut chips below to query AI skills, education, GitHub projects, certifications, or get a dev joke.
+            </div>
+            <div style="color:#A0A5B5; margin-bottom:16px;">
+              Try typing: <strong style="color:var(--accent-mint);">skills</strong>, <strong style="color:var(--accent-mint);">projects</strong>, <strong style="color:var(--accent-mint);">education</strong>, <strong style="color:var(--accent-mint);">certifications</strong>, or <strong style="color:var(--accent-mint);">help</strong>
+            </div>
+          </div>
+
+          <div style="padding: 12px 24px; border-top: 1px solid #323542; background: #181920;">
+            <div class="terminal-prompt-line" style="margin-top:0;">
+              <span class="terminal-prompt-user">anushka@portfolio:~$</span>
+              <input type="text" id="terminalInput" class="terminal-input" placeholder="Type a command (e.g. skills, projects, contact, joke) and press Enter..." autocomplete="off" spellcheck="false">
+            </div>
+
+            <div class="terminal-suggestions">
+              <span style="font-size:0.75rem; color:#8E93A6; align-self:center;">Shortcuts:</span>
+              <button class="terminal-suggestion-chip" data-cmd="skills">skills</button>
+              <button class="terminal-suggestion-chip" data-cmd="projects">projects</button>
+              <button class="terminal-suggestion-chip" data-cmd="education">education</button>
+              <button class="terminal-suggestion-chip" data-cmd="experience">experience</button>
+              <button class="terminal-suggestion-chip" data-cmd="achievements">achievements</button>
+              <button class="terminal-suggestion-chip" data-cmd="certifications">certifications</button>
+              <button class="terminal-suggestion-chip" data-cmd="cat resume.txt">cat resume.txt</button>
+              <button class="terminal-suggestion-chip" data-cmd="cat">cat</button>
+              <button class="terminal-suggestion-chip" data-cmd="joke">joke</button>
+              <button class="terminal-suggestion-chip" data-cmd="clear">clear</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SPOTLIGHT SECTION -->
+    <section class="section-spacing">
+      <div class="container">
+        
+        <div class="section-header">
+          <div>
+            <div class="section-label">
+              <span>[01.B]</span> FEATURED BUILDS
+            </div>
+            <h2 class="section-title">PRODUCTION HIGHLIGHTS</h2>
+          </div>
+          <a href="projects.html" class="section-meta-tag" style="text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
+            <span>VIEW ALL WORKS</span> <span>→</span>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 01: Production-Grade RAG Chatbot -->
+          <article class="project-card">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 001</span>
+            </div>
+            <div class="project-thumbnail">
+              <span class="project-category-tag">GENERATIVE AI • RAG</span>
+              <img src="assets/images/project_rag.svg" alt="Production-Grade RAG Chatbot Architecture Preview" width="800" height="450" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-title">
+                <span>Production-Grade RAG Chatbot</span>
+                <span style="font-size:1.1rem;">🤖</span>
+              </div>
+              <div class="project-role">AI / ML Engineer — Document Q&amp;A Pipeline</div>
+              <p class="project-desc">
+                Production-ready Retrieval-Augmented Generation (RAG) chatbot enabling intelligent PDF document question answering using semantic search, dense vector embeddings, and grounded LLM responses.
+              </p>
+              <ul class="project-feature-list">
+                <li class="project-feature-item">PDF document ingestion and chunking with PyPDF &amp; LangChain</li>
+                <li class="project-feature-item">1024-dim vector embeddings via Hugging Face (BAAI/bge-m3)</li>
+                <li class="project-feature-item">Persistent ChromaDB retrieval with deterministic chunk hashing</li>
+                <li class="project-feature-item">Interactive Streamlit web UI &amp; CLI integrated with DeepSeek API</li>
+              </ul>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">LangChain</span>
+                <span class="tech-tag">DeepSeek API</span>
+                <span class="tech-tag">Hugging Face</span>
+                <span class="tech-tag">ChromaDB</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">PyPDF</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects.html#rag-chatbot" class="btn-card highlight">
+                  <span>🔎</span> DEEP DIVE SPECS
+                </a>
+                <a href="https://github.com/anushkashinde7188/production-rag-chatbot" target="_blank" rel="noopener noreferrer" class="btn-card">
+                  <span>📂</span> REPO ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: AI Multi-Agent Research System -->
+          <article class="project-card">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 002</span>
+            </div>
+            <div class="project-thumbnail">
+              <span class="project-category-tag">MULTI-AGENT • FASTAPI</span>
+              <img src="assets/images/project_multi_agent.svg" alt="AI Multi-Agent Research System Workflow Preview" width="800" height="450" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-title">
+                <span>AI Multi-Agent Research System</span>
+                <span style="font-size:1.1rem;">🧠</span>
+              </div>
+              <div class="project-role">AI Systems Engineer — Autonomous Research Platform</div>
+              <p class="project-desc">
+                Production-ready AI research platform that automates deep web research using 6 collaborative AI agents, real-time web search, quality review loops, and structured citation-backed reports.
+              </p>
+              <ul class="project-feature-list">
+                <li class="project-feature-item">6-agent workflow (Planner, Supervisor, Researcher, Analyzer, Writer, Reviewer)</li>
+                <li class="project-feature-item">Real-time web search &amp; scraping via Tavily API and OpenRouter LLM</li>
+                <li class="project-feature-item">Asynchronous FastAPI backend with SSE streaming &amp; Pydantic validation</li>
+                <li class="project-feature-item">Interactive Streamlit dashboard with Markdown &amp; PDF report export</li>
+              </ul>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">LangGraph</span>
+                <span class="tech-tag">LangChain</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">OpenRouter API</span>
+                <span class="tech-tag">Tavily API</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects.html#multi-agent" class="btn-card highlight">
+                  <span>🔎</span> DEEP DIVE SPECS
+                </a>
+                <a href="https://github.com/anushkashinde7188/AI-Multi-Agent-Research-System" target="_blank" rel="noopener noreferrer" class="btn-card">
+                  <span>📂</span> REPO ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CORE TECHNICAL MATRIX -->
+    <section class="section-spacing" style="background: var(--bg-secondary); border-top: var(--border-width) solid var(--border-color);">
+      <div class="container">
+        
+        <div class="section-header">
+          <div>
+            <div class="section-label">
+              <span>[01.C]</span> TECHNICAL CAPABILITIES
+            </div>
+            <h2 class="section-title">SKILLS &amp; TOOLKIT</h2>
+          </div>
+          <div class="section-meta-tag">
+            STACK: PYTHON + GENAI + CLOUD
+          </div>
+        </div>
+
+        <div class="skills-matrix-grid">
+          
+          <!-- Category 1: Programming & Databases -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">🐍 💾</div>
+            <h3 class="skill-category-title">Programming &amp; Databases</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-item-row">
+                  <span>Python</span>
+                  <span style="color:var(--accent-pink);">PRIMARY</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:92%; background:var(--accent-yellow);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>SQL (MySQL, PostgreSQL)</span>
+                  <span style="color:var(--accent-pink);">CORE</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:86%; background:var(--accent-mint);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>ChromaDB &amp; MongoDB</span>
+                  <span style="color:var(--accent-pink);">VECTOR / NOSQL</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:88%; background:var(--accent-purple);"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category 2: AI & ML -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">🤖 🧠</div>
+            <h3 class="skill-category-title">AI &amp; Machine Learning</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-item-row">
+                  <span>LangChain &amp; LangGraph</span>
+                  <span style="color:var(--accent-pink);">PRODUCTION</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:92%; background:var(--accent-cyan);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>RAG, Semantic Search &amp; Embeddings</span>
+                  <span style="color:var(--accent-pink);">HUGGING FACE</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:90%; background:var(--accent-mint);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>Pandas, NumPy &amp; Deep Learning</span>
+                  <span style="color:var(--accent-pink);">ANALYTICS / CV</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:85%; background:var(--accent-pink);"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category 3: Backend & Web Frameworks -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">⚡ 🌐</div>
+            <h3 class="skill-category-title">APIs &amp; Web Stack</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-item-row">
+                  <span>FastAPI, Pydantic &amp; AsyncIO</span>
+                  <span style="color:var(--accent-pink);">ASYNC APIS</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:90%; background:var(--accent-mint);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>Streamlit &amp; React / Next.js</span>
+                  <span style="color:var(--accent-pink);">FULL STACK</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:86%; background:var(--accent-orange);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>Node.js, Express &amp; Flask</span>
+                  <span style="color:var(--accent-pink);">REST APIS</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:85%; background:var(--accent-yellow);"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category 4: Cloud & Tools -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">☁️ 🛠️</div>
+            <h3 class="skill-category-title">Cloud &amp; Developer Tools</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-item-row">
+                  <span>AWS (Kinesis, Lambda, DynamoDB, S3, Athena, SNS)</span>
+                  <span style="color:var(--accent-pink);">CLOUD</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:84%; background:var(--accent-yellow);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>Git, GitHub &amp; DigitalOcean</span>
+                  <span style="color:var(--accent-pink);">WORKFLOW</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:90%; background:var(--accent-purple);"></div>
+                </div>
+              </li>
+              <li>
+                <div class="skill-item-row">
+                  <span>Swagger &amp; Postman</span>
+                  <span style="color:var(--accent-pink);">API TESTING</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" style="width:88%; background:var(--accent-cyan);"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="section-spacing">
+      <div class="container">
+        <div class="brutal-card" style="background:var(--accent-yellow); padding: 48px; text-align:center; transform:none;">
+          <div style="font-family:var(--font-mono); font-weight:800; font-size:0.9rem; margin-bottom:12px;">
+            [READY TO COLLABORATE?]
+          </div>
+          <h2 style="font-family:var(--font-display); font-size:clamp(2rem, 5vw, 3.4rem); font-weight:800; letter-spacing:-1px; margin-bottom:20px; line-height:1.1;">
+            LOOKING FOR AN AI / SOFTWARE DEVELOPER WHO SHIPS PRODUCTION SYSTEMS?
+          </h2>
+          <p style="font-size:1.1rem; max-width:640px; margin:0 auto 32px; color:#27272A; font-weight:500;">
+            Whether you have an entry-level AI/ML role, software development opening, or an ambitious engineering project — let's build something impactful together.
+          </p>
+          <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+            <a href="contact.html" class="btn-primary" style="background:var(--ink); color:#FFF; box-shadow: 4px 4px 0px var(--accent-pink);">
+              <span>💌</span> SEND A MESSAGE
+            </a>
+            <a href="about.html" class="btn-secondary" style="background:#FFF;">
+              <span>👀</span> READ MY STORY
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Sticker Tray Overlay -->
+  <div class="sticker-palette-tray" id="stickerPaletteTray" aria-label="Cute Sticker Palette">
+    <span class="sticker-tray-title">STAMP CUTE:</span>
+    <div class="sticker-tray-items" id="stickerTrayItems">
+      <button class="tray-sticker-btn" data-emoji="⭐" title="Star Sticker">⭐</button>
+      <button class="tray-sticker-btn" data-emoji="💖" title="Heart Sticker">💖</button>
+      <button class="tray-sticker-btn" data-emoji="⚡" title="Lightning Sticker">⚡</button>
+      <button class="tray-sticker-btn" data-emoji="☕" title="Coffee/Chai Sticker">☕</button>
+      <button class="tray-sticker-btn" data-emoji="🚀" title="Rocket Sticker">🚀</button>
+      <button class="tray-sticker-btn" data-emoji="✨" title="Sparkle Sticker">✨</button>
+    </div>
+    <button type="button" class="sticker-fab-toggle" id="stickerFabToggle" aria-label="Open sticker palette" aria-expanded="false">✨</button>
+  </div>
+
+  <!-- Swiss Brutalist Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <h3>ANUSHKA SHINDE // AI &amp; DEV</h3>
+          <p>
+            MCA student at K.K. Wagh College of Engineering and Research, Nashik. Focused on building production RAG chatbots, multi-agent AI platforms, and full-stack software.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="system-btn" onclick="window.copyText('anushkashinde1504@gmail.com', 'Email')">
+              <span>📧</span> anushkashinde1504@gmail.com
+            </button>
+            <button class="system-btn" onclick="window.copyText('+917666010247', 'Phone')">
+              <span>📱</span> +91 7666010247
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>PAGES</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">[01] Overview (Home)</a></li>
+            <li><a href="about.html">[02] About &amp; Experience</a></li>
+            <li><a href="projects.html">[03] Projects Lab</a></li>
+            <li><a href="achievements.html">[04] Achievements &amp; Awards</a></li>
+            <li><a href="contact.html">[05] Contact &amp; Connect</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>TECH ARSENAL</h4>
+          <ul class="footer-nav-list">
+            <li><span>• Python &amp; SQL (MySQL / PostgreSQL)</span></li>
+            <li><span>• LangChain, LangGraph &amp; RAG</span></li>
+            <li><span>• FastAPI, Pydantic &amp; AsyncIO</span></li>
+            <li><span>• ChromaDB &amp; Hugging Face</span></li>
+            <li><span>• AWS Cloud, Git &amp; Postman</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>CONNECT</h4>
+          <ul class="footer-nav-list">
+            <li><a href="https://github.com/anushkashinde7188" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/anushkashinde15/" target="_blank" rel="noopener noreferrer">LinkedIn Network ↗</a></li>
+            <li><a href="mailto:anushkashinde1504@gmail.com">Direct Email ↗</a></li>
+            <li><a href="tel:+917666010247">Direct Call ↗</a></li>
+            <li><a href="assets/Anushka_Shinde_Resume.html" target="_blank" rel="noopener noreferrer">Printable Resume ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>
+          <span>© 2026 ANUSHKA SHINDE. CRAFTED WITH SWISS PRECISION &amp; NEO-BRUTALIST LOVE.</span>
+        </div>
+        <div style="display:flex; gap:16px; align-items:center;">
+          <span>NASHIK, MH [20.00°N, 73.78°E]</span>
+          <a href="#" style="text-decoration:underline;">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/terminal.js"></script>
+</body>
+</html>

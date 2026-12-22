@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#CFFAFE"/>
+  <g stroke="#121316" stroke-width="2" opacity="0.12">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <rect x="36" y="34" width="728" height="382" fill="#121316" stroke="#121316" stroke-width="4"/>
+  <rect x="36" y="34" width="728" height="44" fill="#FFE500" stroke="#121316" stroke-width="4"/>
+  <circle cx="62" cy="56" r="7" fill="#FF4D8D" stroke="#121316" stroke-width="2.5"/>
+  <circle cx="86" cy="56" r="7" fill="#2EE59D" stroke="#121316" stroke-width="2.5"/>
+  <circle cx="110" cy="56" r="7" fill="#FFFDF7" stroke="#121316" stroke-width="2.5"/>
+  <text x="136" y="62" font-family="monospace" font-size="16" font-weight="bold" fill="#121316">MRI_VISION_LAB // TENSORFLOW + VGG16 + FLASK</text>
+
+  <!-- Left MRI Scan Box -->
+  <rect x="66" y="106" width="230" height="276" fill="#1E2028" stroke="#2EE59D" stroke-width="3"/>
+  <circle cx="181" cy="220" r="76" fill="#2B2E3B" stroke="#2EE59D" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <ellipse cx="164" cy="212" rx="28" ry="42" fill="#3E4354" stroke="#A5F3FC" stroke-width="2"/>
+  <ellipse cx="198" cy="212" rx="28" ry="42" fill="#3E4354" stroke="#A5F3FC" stroke-width="2"/>
+  <circle cx="204" cy="196" r="14" fill="#FF4D8D" opacity="0.85"/>
+  <line x1="80" y1="220" x2="282" y2="220" stroke="#FFE500" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="181" y="346" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#2EE59D">INFERENCE: &lt;100ms</text>
+  <text x="181" y="366" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#A5F3FC">ROC-AUC &gt; 0.98 (1,600 SCANS)</text>
+
+  <!-- Right Classification Bars -->
+  <rect x="326" y="106" width="408" height="276" fill="#FFFDF7" stroke="#FFE500" stroke-width="3"/>
+  <text x="350" y="140" font-family="monospace" font-size="16" font-weight="bold" fill="#121316">4-CLASS MRI SOFTMAX DIAGNOSTICS</text>
+
+  <text x="350" y="180" font-family="monospace" font-size="13" font-weight="bold" fill="#121316">GLIOMA</text>
+  <rect x="350" y="188" width="340" height="20" fill="#E5E7EB" stroke="#121316" stroke-width="2"/>
+  <rect x="350" y="188" width="290" height="20" fill="#FF4D8D" stroke="#121316" stroke-width="2"/>
+
+  <text x="350" y="232" font-family="monospace" font-size="13" font-weight="bold" fill="#121316">MENINGIOMA</text>
+  <rect x="350" y="240" width="340" height="20" fill="#E5E7EB" stroke="#121316" stroke-width="2"/>
+  <rect x="350" y="240" width="82" height="20" fill="#C4B5FD" stroke="#121316" stroke-width="2"/>
+
+  <text x="350" y="284" font-family="monospace" font-size="13" font-weight="bold" fill="#121316">PITUITARY TUMOR</text>
+  <rect x="350" y="292" width="340" height="20" fill="#E5E7EB" stroke="#121316" stroke-width="2"/>
+  <rect x="350" y="292" width="52" height="20" fill="#FFE500" stroke="#121316" stroke-width="2"/>
+
+  <text x="350" y="336" font-family="monospace" font-size="13" font-weight="bold" fill="#121316">NO TUMOR (HEALTHY)</text>
+  <rect x="350" y="344" width="340" height="20" fill="#E5E7EB" stroke="#121316" stroke-width="2"/>
+  <rect x="350" y="344" width="34" height="20" fill="#2EE59D" stroke="#121316" stroke-width="2"/>
+</svg>

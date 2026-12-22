@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#FFE4EE"/>
+  <g stroke="#121316" stroke-width="2" opacity="0.12">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <rect x="36" y="34" width="728" height="382" fill="#FFFDF7" stroke="#121316" stroke-width="4"/>
+  <rect x="36" y="34" width="728" height="44" fill="#2EE59D" stroke="#121316" stroke-width="4"/>
+  <circle cx="62" cy="56" r="7" fill="#FF4D8D" stroke="#121316" stroke-width="2.5"/>
+  <circle cx="86" cy="56" r="7" fill="#FFE500" stroke="#121316" stroke-width="2.5"/>
+  <circle cx="110" cy="56" r="7" fill="#FFFDF7" stroke="#121316" stroke-width="2.5"/>
+  <text x="136" y="62" font-family="monospace" font-size="16" font-weight="bold" fill="#121316">MULTI_AGENT_GRAPH // LANGGRAPH + FASTAPI + TAVILY</text>
+
+  <!-- 6 Agents Grid -->
+  <rect x="66" y="106" width="196" height="82" fill="#FFE500" stroke="#121316" stroke-width="3.5"/>
+  <text x="164" y="140" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#121316">01. PLANNER</text>
+  <text x="164" y="164" text-anchor="middle" font-family="monospace" font-size="12" fill="#121316">Query Decomposition</text>
+
+  <path d="M266 147 H296" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="296,140 310,147 296,154" fill="#121316"/>
+
+  <rect x="314" y="106" width="196" height="82" fill="#C4B5FD" stroke="#121316" stroke-width="3.5"/>
+  <text x="412" y="140" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#121316">02. SUPERVISOR</text>
+  <text x="412" y="164" text-anchor="middle" font-family="monospace" font-size="12" fill="#121316">StateGraph Control</text>
+
+  <path d="M514 147 H544" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="544,140 558,147 544,154" fill="#121316"/>
+
+  <rect x="562" y="106" width="174" height="82" fill="#A5F3FC" stroke="#121316" stroke-width="3.5"/>
+  <text x="649" y="140" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#121316">03. RESEARCH</text>
+  <text x="649" y="164" text-anchor="middle" font-family="monospace" font-size="12" fill="#121316">Tavily Web Search</text>
+
+  <!-- Arrow down -->
+  <path d="M649 192 V222" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="642,222 649,236 656,222" fill="#121316"/>
+
+  <!-- Bottom Row Agents -->
+  <rect x="562" y="240" width="174" height="82" fill="#FED7AA" stroke="#121316" stroke-width="3.5"/>
+  <text x="649" y="274" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#121316">04. ANALYZER</text>
+  <text x="649" y="298" text-anchor="middle" font-family="monospace" font-size="12" fill="#121316">Evidence Synthesis</text>
+
+  <path d="M558 281 H528" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="528,274 514,281 528,288" fill="#121316"/>
+
+  <rect x="314" y="240" width="196" height="82" fill="#2EE59D" stroke="#121316" stroke-width="3.5"/>
+  <text x="412" y="274" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#121316">05. WRITER</text>
+  <text x="412" y="298" text-anchor="middle" font-family="monospace" font-size="12" fill="#121316">Cited MD / PDF Report</text>
+
+  <path d="M310 281 H280" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="280,274 266,281 280,288" fill="#121316"/>
+
+  <rect x="66" y="240" width="196" height="82" fill="#FF4D8D" stroke="#121316" stroke-width="3.5"/>
+  <text x="164" y="274" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#FFF">06. REVIEWER</text>
+  <text x="164" y="298" text-anchor="middle" font-family="monospace" font-size="12" fill="#FFF">Score (1-10) &amp; Loop</text>
+
+  <!-- Status Strip -->
+  <rect x="66" y="344" width="670" height="44" fill="#121316"/>
+  <text x="86" y="371" font-family="monospace" font-size="13.5" font-weight="bold" fill="#FFE500">FASTAPI ASYNC SSE STREAM  •  PYDANTIC SCHEMAS  •  OPENROUTER API  •  STREAMLIT UI</text>
+</svg>

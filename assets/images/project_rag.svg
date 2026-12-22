@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#F3E8FF"/>
+  <g stroke="#121316" stroke-width="2" opacity="0.12">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Top Window Header -->
+  <rect x="36" y="34" width="728" height="382" fill="#FFFDF7" stroke="#121316" stroke-width="4"/>
+  <rect x="42" y="40" width="728" height="382" fill="none" stroke="#121316" stroke-width="0"/>
+  <rect x="36" y="34" width="728" height="44" fill="#FFE500" stroke="#121316" stroke-width="4"/>
+  <circle cx="62" cy="56" r="7" fill="#FF4D8D" stroke="#121316" stroke-width="2.5"/>
+  <circle cx="86" cy="56" r="7" fill="#FFFDF7" stroke="#121316" stroke-width="2.5"/>
+  <circle cx="110" cy="56" r="7" fill="#2EE59D" stroke="#121316" stroke-width="2.5"/>
+  <text x="136" y="62" font-family="monospace" font-size="16" font-weight="bold" fill="#121316">RAG_CHATBOT.PY // LANGCHAIN + DEEPSEEK + CHROMADB</text>
+
+  <!-- Pipeline Nodes -->
+  <rect x="66" y="114" width="144" height="106" fill="#A5F3FC" stroke="#121316" stroke-width="3.5"/>
+  <text x="138" y="152" text-anchor="middle" font-family="sans-serif" font-size="28">📄</text>
+  <text x="138" y="182" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#121316">PDF INGEST</text>
+  <text x="138" y="202" text-anchor="middle" font-family="monospace" font-size="11" fill="#121316">PyPDF + Chunks</text>
+
+  <path d="M214 167 H248" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="248,160 262,167 248,174" fill="#121316"/>
+
+  <rect x="266" y="114" width="144" height="106" fill="#C4B5FD" stroke="#121316" stroke-width="3.5"/>
+  <text x="338" y="152" text-anchor="middle" font-family="sans-serif" font-size="28">🧠</text>
+  <text x="338" y="182" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#121316">BAAI/bge-m3</text>
+  <text x="338" y="202" text-anchor="middle" font-family="monospace" font-size="11" fill="#121316">1024-d Vectors</text>
+
+  <path d="M414 167 H448" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="448,160 462,167 448,174" fill="#121316"/>
+
+  <rect x="466" y="114" width="124" height="106" fill="#2EE59D" stroke="#121316" stroke-width="3.5"/>
+  <text x="528" y="152" text-anchor="middle" font-family="sans-serif" font-size="28">🗄️</text>
+  <text x="528" y="182" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#121316">CHROMADB</text>
+  <text x="528" y="202" text-anchor="middle" font-family="monospace" font-size="11" fill="#121316">Semantic Search</text>
+
+  <path d="M594 167 H624" stroke="#121316" stroke-width="3.5"/>
+  <polygon points="624,160 638,167 624,174" fill="#121316"/>
+
+  <rect x="642" y="114" width="94" height="106" fill="#FF4D8D" stroke="#121316" stroke-width="3.5"/>
+  <text x="689" y="152" text-anchor="middle" font-family="sans-serif" font-size="28">🤖</text>
+  <text x="689" y="182" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#FFF">DEEPSEEK</text>
+  <text x="689" y="202" text-anchor="middle" font-family="monospace" font-size="11" fill="#FFF">LLM API</text>
+
+  <!-- Chat Preview Bar -->
+  <rect x="66" y="252" width="670" height="132" fill="#F8F9FA" stroke="#121316" stroke-width="3.5"/>
+  <rect x="82" y="270" width="290" height="36" fill="#FFE500" stroke="#121316" stroke-width="2.5"/>
+  <text x="96" y="293" font-family="monospace" font-size="13" font-weight="bold" fill="#121316">Q: Summarize key findings from PDF?</text>
+  <rect x="190" y="320" width="528" height="46" fill="#D1FAE5" stroke="#121316" stroke-width="2.5"/>
+  <text x="204" y="340" font-family="monospace" font-size="12.5" font-weight="bold" fill="#121316">A: Grounded response generated with exact [source:page] citations</text>
+  <text x="204" y="357" font-family="monospace" font-size="11.5" fill="#121316">   via Streamlit UI &amp; LangChain Retrieval Chain.</text>
+</svg>

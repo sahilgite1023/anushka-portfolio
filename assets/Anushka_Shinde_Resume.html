@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anushka Shinde — Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #121316;
+      background: #FFFDF7;
+      line-height: 1.5;
+      padding: 32px 20px;
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #FFF;
+      border: 3px solid #121316;
+      box-shadow: 6px 6px 0 #121316;
+      padding: 32px;
+    }
+    header {
+      border-bottom: 3px solid #121316;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    h1 { font-size: 1.9rem; letter-spacing: -0.5px; }
+    .role { font-weight: 700; color: #4A4D55; margin-top: 2px; }
+    .contact { font-size: 0.88rem; text-align: right; }
+    .contact a { color: #121316; text-decoration: underline; }
+    h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: #FFE500;
+      display: inline-block;
+      padding: 2px 8px;
+      border: 2px solid #121316;
+      margin: 18px 0 10px;
+    }
+    .item { margin-bottom: 12px; }
+    .item-head { display: flex; justify-content: space-between; font-weight: 700; flex-wrap: wrap; gap: 6px; }
+    .sub { font-size: 0.88rem; color: #4A4D55; font-weight: 600; margin-top: 2px; }
+    ul { padding-left: 18px; margin-top: 4px; font-size: 0.94rem; }
+    p { font-size: 0.94rem; }
+    .print-bar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 2px solid #121316;
+      background: #FFE500;
+      color: #121316;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 #121316;
+    }
+    @media print {
+      body { background: #FFF; padding: 0; }
+      .sheet { border: none; box-shadow: none; padding: 0; }
+      .print-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <a href="../index.html" class="btn" style="background:#FFF;">← Back to Portfolio</a>
+    <button class="btn" onclick="window.print()">🖨️ Print / Save PDF</button>
+  </div>
+  <main class="sheet">
+    <header>
+      <div>
+        <h1>Anushka Shinde</h1>
+        <div class="role">AI/ML &amp; Full-Stack Developer &bull; MCA Candidate</div>
+      </div>
+      <div class="contact">
+        <div>Nashik, Maharashtra, India</div>
+        <div><a href="mailto:anushkashinde1504@gmail.com">anushkashinde1504@gmail.com</a> &bull; +91 7666010247</div>
+        <div><a href="https://github.com/anushkashinde7188" target="_blank" rel="noopener noreferrer">github.com/anushkashinde7188</a> &bull; <a href="https://www.linkedin.com/in/anushkashinde15/" target="_blank" rel="noopener noreferrer">linkedin.com/in/anushkashinde15</a></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>MCA student with hands-on experience in AI/ML. Built a production-ready RAG chatbot and a multi-agent AI research platform using Python, LangChain, LangGraph, and FastAPI. Published researcher and hackathon leader seeking an entry-level AI or software development role.</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p><strong>Programming &amp; Databases:</strong> Python, SQL (MySQL, PostgreSQL), ChromaDB</p>
+      <p style="margin-top:4px;"><strong>AI &amp; ML:</strong> LangChain, LangGraph, RAG, Semantic Search, Vector Embeddings (Hugging Face), Pydantic, AsyncIO, Streamlit, Pandas, NumPy</p>
+      <p style="margin-top:4px;"><strong>Cloud &amp; Tools:</strong> AWS (Kinesis, Lambda, DynamoDB, S3, Athena, SNS), DigitalOcean, Git, GitHub, Swagger, Postman</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-head"><span>Full Stack Developer Intern &mdash; Wind Hans Technology, Nashik</span><span>Jan 2026 | 6 Months</span></div>
+        <ul>
+          <li>Worked on web development tasks across the stack and built responsive UI components for web applications.</li>
+          <li>Gained hands-on experience with real-time team development workflows, including collaboration and iterative delivery.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><span>AI Intern &mdash; AICTE TechSaksham (Remote)</span><span>Dec 2025 | 1 Month</span></div>
+        <ul>
+          <li>Worked on AI/ML fundamentals and applied Python and data analysis basics to introductory analytical problem-solving tasks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-head"><span>Production-Grade RAG Chatbot</span><span><a href="https://github.com/anushkashinde7188/production-rag-chatbot" target="_blank" rel="noopener noreferrer">GitHub Repo</a></span></div>
+        <div class="sub">Python, LangChain, DeepSeek API, Hugging Face, ChromaDB, Streamlit, PyPDF</div>
+        <ul>
+          <li>Developed a production-ready Retrieval-Augmented Generation (RAG) chatbot that enables intelligent document question answering using semantic search.</li>
+          <li>Implemented PDF document ingestion, vector embeddings with the BAAI/bge-m3 model, and ChromaDB-based retrieval to ground LLM answers in source documents.</li>
+          <li>Built an interactive Streamlit interface with secure API integration for the DeepSeek LLM.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><span>AI Multi-Agent Research System</span><span><a href="https://github.com/anushkashinde7188/AI-Multi-Agent-Research-System" target="_blank" rel="noopener noreferrer">GitHub Repo</a></span></div>
+        <div class="sub">Python, FastAPI, LangGraph, LangChain, Streamlit, OpenRouter API, Tavily API</div>
+        <ul>
+          <li>Developed a production-ready AI research platform that automates deep web research using collaborative AI agents.</li>
+          <li>Implemented a multi-agent workflow with real-time web search, report generation, and source citations using LangGraph and LangChain.</li>
+          <li>Built an asynchronous FastAPI backend with Pydantic validation and an interactive Streamlit dashboard.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head"><span>Master of Computer Applications (MCA) &mdash; K.K. Wagh College of Engineering and Research, Nashik</span><span>2025 – 2027</span></div>
+      </div>
+      <div class="item">
+        <div class="item-head"><span>Bachelor of Computer Applications (BCA) &mdash; Sandip University, Nashik | CGPA: 8.32</span><span>2022 – 2025</span></div>
+      </div>
+      <div class="item">
+        <div class="item-head"><span>Higher Secondary Certificate (HSC) &mdash; K.K. Wagh Arts, Science and Commerce College | 77%</span><span>2022</span></div>
+      </div>
+      <div class="item">
+        <div class="item-head"><span>Secondary School Certificate (SSC) &mdash; SNJB English Medium School | 87%</span><span>2020</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Business Analytics with Excel &mdash; Simplilearn (Sep 2026)</li>
+        <li>30 Days Power BI Micro Course &mdash; SkillCourse (Sep 2026)</li>
+        <li>Getting Started with AWS &mdash; Simplilearn (Aug 2026)</li>
+        <li>Data Analytics Job Simulation &mdash; Deloitte (May 2026)</li>
+        <li>Data Analysis with Python &mdash; TechSaksham (Mar 2024)</li>
+        <li>Google UI/UX Design &mdash; Coursera (Feb 2024)</li>
+        <li>Data Science and Machine Learning &mdash; YBI Foundation (Dec 2023)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Achievements &amp; Publication</h2>
+      <ul>
+        <li>2x Winner, Poster Presentation Competition; Runner-Up, Web Development Competition and Tech Trek Competition (Sandip University); Head, ASCEND 2K26 Mini Hackathon</li>
+        <li>Participated in NASA Space Apps Challenge (2022, 2024, 2025), InitHacks 2023, and SunHacks 2024</li>
+        <li>Research Paper: Integrated Machine Learning Approach for Real-Time Cardiovascular Health and Blood Flow Anomaly Detection &mdash; IRJMETS</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

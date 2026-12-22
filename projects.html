@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Projects Lab — Anushka Shinde Portfolio</title>
+  <meta name="description" content="Explore AI/ML, Generative AI, Deep Learning, and Full-Stack projects built by Anushka Shinde, including Production-Grade RAG Chatbot, AI Multi-Agent Research System, Brain Tumor MRI Detection, and RupeeGo Payment API.">
+  <meta name="keywords" content="Anushka Shinde Projects, RAG Chatbot, LangGraph Multi-Agent System, Brain Tumor Detection, RupeeGo Payment System, GitHub">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%20%220%22%20%22100%22%20%22100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Top System & Ticker Utility Bar -->
+  <aside class="top-system-bar" aria-label="System status bar">
+    <div class="system-ticker-marquee">
+      <div class="system-ticker-item">
+        <span class="pulse-dot"></span> <span>SYS.PAGE: [03] PROJECTS.SYS</span>
+      </div>
+      <div class="system-ticker-item">
+        <span>🤖 AI SYSTEMS: RAG CHATBOT • MULTI-AGENT RESEARCH • MRI DETECTION</span>
+      </div>
+      <div class="system-ticker-item">
+        <span>🌐 BACKEND &amp; WEB: RUPEEGO PAYMENT API • CONTACT MANAGER</span>
+      </div>
+      <div class="system-ticker-item">
+        <span>⚡ STACK: PYTHON, LANGCHAIN, LANGGRAPH, FASTAPI, TENSORFLOW, NODE.JS</span>
+      </div>
+      <div class="system-ticker-item">
+        <span class="pulse-dot"></span> <span>SYS.PAGE: [03] PROJECTS.SYS</span>
+      </div>
+    </div>
+
+    <div class="system-actions">
+      <span id="liveClock" style="font-weight:700; color:var(--accent-yellow);">13:20:00 IST</span>
+      <button class="system-btn" id="audioToggleBtn" title="Toggle cute sound effects">
+        <span>🔇</span> SOUND: OFF
+      </button>
+      <button class="system-btn" id="themeToggleBtn" title="Switch theme">
+        <span>🎨</span> ☀️ LIGHT
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Swiss Header Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-badge" id="brandLogo">
+        <span>ANUSHKA SHINDE</span>
+        <span class="brand-stamp">AI.DEV</span>
+      </a>
+
+      <button
+        class="mobile-nav-toggle"
+        id="mobileNavToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </span>
+        <span class="mobile-nav-label">MENU</span>
+      </button>
+
+      <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <div class="mobile-drawer-header">
+          <span class="drawer-title">NAVIGATION</span>
+          <span class="drawer-stamp">SYS.05</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">
+              <span class="nav-idx">[01]</span>
+              <span>OVERVIEW</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">
+              <span class="nav-idx">[02]</span>
+              <span>ABOUT &amp; EXP</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="projects.html" class="nav-link active">
+              <span class="nav-idx">[03]</span>
+              <span>PROJECTS</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="achievements.html" class="nav-link">
+              <span class="nav-idx">[04]</span>
+              <span>ACHIEVEMENTS</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">
+              <span class="nav-idx">[05]</span>
+              <span>CONTACT</span>
+            </a>
+          </li>
+        </ul>
+        <div class="mobile-drawer-controls" aria-label="System controls">
+          <div class="drawer-clock-row">
+            <span class="drawer-clock-label">NASHIK TIME</span>
+            <span id="mobileLiveClock" class="drawer-clock-value">13:20:00 IST</span>
+          </div>
+          <div class="drawer-control-btns">
+            <button type="button" class="system-btn drawer-control-btn" id="mobileAudioToggleBtn" title="Toggle cute sound effects">
+              <span>🔇</span> SOUND: OFF
+            </button>
+            <button type="button" class="system-btn drawer-control-btn" id="mobileThemeToggleBtn" title="Switch theme">
+              <span>🎨</span> ☀️ LIGHT
+            </button>
+          </div>
+        </div>
+        <div class="mobile-drawer-footer">
+          <a href="contact.html" class="cta-button drawer-cta-btn">
+            <span>(◕‿◕)</span> HIRE ME
+          </a>
+          <div class="drawer-meta-note">NASHIK, IN // READY FOR ROLES</div>
+        </div>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="contact.html" class="cta-button">
+          <span>(◕‿◕)</span> HIRE ME
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Projects Page Content -->
+  <main>
+    <section class="section-spacing">
+      <div class="container">
+        
+        <!-- Header & Category Filter Controls -->
+        <div class="section-header">
+          <div>
+            <div class="section-label">
+              <span>[03.A]</span> SELECTED WORKS &amp; GITHUB REPOSITORIES
+            </div>
+            <h1 class="section-title">PROJECTS LAB</h1>
+          </div>
+          <a href="https://github.com/anushkashinde7188?tab=repositories" target="_blank" rel="noopener noreferrer" class="section-meta-tag" style="text-decoration:none;">
+            GITHUB: @ANUSHKASHINDE7188 ↗
+          </a>
+        </div>
+
+        <!-- Filter Buttons Bar -->
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-bottom:36px; padding:12px; background:var(--bg-secondary); border:var(--border-width) solid var(--border-color); box-shadow:var(--hard-shadow-sm);">
+          <span style="font-family:var(--font-mono); font-weight:800; font-size:0.85rem; align-self:center; margin-right:8px;">FILTER STACK:</span>
+          <button class="btn-card project-filter-btn active" data-filter="all" style="background:var(--accent-yellow);">
+            <span>⚡ ALL PROJECTS [06]</span>
+          </button>
+          <button class="btn-card project-filter-btn" data-filter="ai">
+            <span>🤖 AI &amp; GENAI [04]</span>
+          </button>
+          <button class="btn-card project-filter-btn" data-filter="backend">
+            <span>🗄️ BACKEND &amp; APIS [02]</span>
+          </button>
+          <button class="btn-card project-filter-btn" data-filter="fullstack">
+            <span>🌐 FULL STACK &amp; UI [03]</span>
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          
+          <!-- PROJECT 01: PRODUCTION-GRADE RAG CHATBOT -->
+          <article class="project-card" data-category="ai fullstack" id="rag-chatbot">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 001 • GENERATIVE AI</span>
+            </div>
+
+            <div class="project-thumbnail">
+              <span class="project-category-tag">RAG • STREAMLIT CLOUD READY</span>
+              <img src="assets/images/project_rag.svg" alt="Production-Grade RAG Chatbot Architecture Preview" width="800" height="450">
+            </div>
+
+            <div class="project-content">
+              <div class="project-title">
+                <span>Production-Grade RAG Chatbot</span>
+                <span style="font-size:1.15rem;">🤖</span>
+              </div>
+              <div class="project-role">AI / ML Engineer | Document Q&amp;A &amp; Semantic Search</div>
+
+              <p class="project-desc">
+                Production-ready Retrieval-Augmented Generation (RAG) chatbot enabling intelligent document question answering. Combines PyPDF ingestion, LangChain chunking, BAAI/bge-m3 Hugging Face vector embeddings, ChromaDB semantic retrieval, and DeepSeek LLM responses inside a Streamlit interface and CLI.
+              </p>
+
+              <div style="background:var(--bg-secondary); border:1.5px solid var(--border-color); padding:16px; margin-bottom:18px;">
+                <div style="font-family:var(--font-mono); font-size:0.8rem; font-weight:800; margin-bottom:8px; color:var(--accent-pink);">
+                  KEY ARCHITECTURAL HIGHLIGHTS:
+                </div>
+                <ul class="project-feature-list">
+                  <li class="project-feature-item">
+                    <strong>Dense Multilingual Embeddings:</strong> Uses 1024-dimensional <code>BAAI/bge-m3</code> vectors cached via <code>@st.cache_resource</code>.
+                  </li>
+                  <li class="project-feature-item">
+                    <strong>Idempotent ChromaDB Persistence:</strong> Deterministic chunk hashing (<code>source:page:chunk_index</code>) avoids duplicate embeddings.
+                  </li>
+                  <li class="project-feature-item">
+                    <strong>Grounded Citations:</strong> Injects retrieved context chunks directly into DeepSeek prompts with exact source citations.
+                  </li>
+                  <li class="project-feature-item">
+                    <strong>Dual UI + CLI:</strong> Features both a Streamlit web chatbot (<code>app.py</code>) and CLI ingestion/query tools.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag" style="background:var(--accent-yellow-light);">Python</span>
+                <span class="tech-tag" style="background:var(--accent-mint-light);">LangChain</span>
+                <span class="tech-tag" style="background:var(--accent-pink-light);">DeepSeek API</span>
+                <span class="tech-tag" style="background:var(--accent-purple-light);">Hugging Face</span>
+                <span class="tech-tag">ChromaDB</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">PyPDF</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-card highlight" onclick="openArchModal('rag')">
+                  <span>📐</span> VIEW ARCHITECTURE
+                </button>
+                <a href="https://github.com/anushkashinde7188/production-rag-chatbot" target="_blank" rel="noopener noreferrer" class="btn-card">
+                  <span>📂</span> GITHUB REPO ↗
+                </a>
+                <button class="btn-card" onclick="window.copyText('https://github.com/anushkashinde7188/production-rag-chatbot', 'RAG Chatbot Repo URL')">
+                  <span>📋</span> COPY URL
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: AI MULTI-AGENT RESEARCH SYSTEM -->
+          <article class="project-card" data-category="ai backend" id="multi-agent">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 002 • MULTI-AGENT AI</span>
+            </div>
+
+            <div class="project-thumbnail">
+              <span class="project-category-tag">LANGGRAPH • FASTAPI</span>
+              <img src="assets/images/project_multi_agent.svg" alt="AI Multi-Agent Research System Workflow Preview" width="800" height="450">
+            </div>
+
+            <div class="project-content">
+              <div class="project-title">
+                <span>AI Multi-Agent Research System</span>
+                <span style="font-size:1.15rem;">🧠</span>
+              </div>
+              <div class="project-role">AI Systems Engineer | Autonomous Web Research Platform</div>
+
+              <p class="project-desc">
+                Production-ready AI research platform automating deep web research using 6 collaborative AI agents (Planner, Supervisor, Researcher, Analyzer, Writer, Reviewer). Built with LangGraph, LangChain, OpenRouter, Tavily search, an asynchronous FastAPI backend with Pydantic validation, and a Streamlit dashboard.
+              </p>
+
+              <div style="background:var(--bg-secondary); border:1.5px solid var(--border-color); padding:16px; margin-bottom:18px;">
+                <div style="font-family:var(--font-mono); font-size:0.8rem; font-weight:800; margin-bottom:8px; color:var(--accent-pink);">
+                  KEY ARCHITECTURAL HIGHLIGHTS:
+                </div>
+                <ul class="project-feature-list">
+                  <li class="project-feature-item">
+                    <strong>6-Agent LangGraph StateGraph:</strong> Coordinates planning, Tavily search, BeautifulSoup scraping, synthesis, writing, and quality scoring.
+                  </li>
+                  <li class="project-feature-item">
+                    <strong>Async FastAPI + SSE:</strong> Streams live agent execution statuses (<code>WAITING</code>, <code>RUNNING</code>, <code>DONE</code>) with Pydantic schemas.
+                  </li>
+                  <li class="project-feature-item">
+                    <strong>Cited Deliverables:</strong> Compiles structured Markdown and ReportLab PDF reports backed by SQLite history persistence.
+                  </li>
+                  <li class="project-feature-item">
+                    <strong>Tested Engineering:</strong> Includes structured logging and Pytest test suites across agents, graph, services, and API routes.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag" style="background:var(--accent-yellow-light);">Python</span>
+                <span class="tech-tag" style="background:var(--accent-mint-light);">FastAPI</span>
+                <span class="tech-tag" style="background:var(--accent-pink-light);">LangGraph</span>
+                <span class="tech-tag" style="background:var(--accent-purple-light);">LangChain</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">OpenRouter API</span>
+                <span class="tech-tag">Tavily API</span>
+                <span class="tech-tag">Pydantic</span>
+                <span class="tech-tag">AsyncIO</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-card highlight" onclick="openArchModal('multiagent')">
+                  <span>📐</span> VIEW ARCHITECTURE
+                </button>
+                <a href="https://github.com/anushkashinde7188/AI-Multi-Agent-Research-System" target="_blank" rel="noopener noreferrer" class="btn-card">
+                  <span>📂</span> GITHUB REPO ↗
+                </a>
+                <button class="btn-card" onclick="window.copyText('https://github.com/anushkashinde7188/AI-Multi-Agent-Research-System', 'Multi-Agent Research Repo URL')">
+                  <span>📋</span> COPY URL
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: BRAIN TUMOR DETECTION USING DEEP LEARNING -->
+          <article class="project-card" data-category="ai" id="brain-tumor">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 003 • COMPUTER VISION</span>
+            </div>
+
+            <div class="project-thumbnail">
+              <span class="project-category-tag">TENSORFLOW • VGG16 • FLASK</span>
+              <img src="assets/images/project_brain_tumor.svg" alt="Brain Tumor Detection MRI Deep Learning Preview" width="800" height="450">
+            </div>
+
+            <div class="project-content">
+              <div class="project-title">
+                <span>Brain Tumor Detection (MRI Deep Learning)</span>
+                <span style="font-size:1.15rem;">🔬</span>
+              </div>
+              <div class="project-role">ML &amp; Computer Vision Developer | Medical Imaging App</div>
+
+              <p class="project-desc">
+                AI-driven medical computer vision application built with TensorFlow/Keras and Flask to classify cranial MRI scans across 4 classes (Glioma, Meningioma, Pituitary Tumor, No Tumor) using fine-tuned VGG16 transfer learning with sub-100ms inference latency and ROC-AUC &gt; 0.98.
+              </p>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">TensorFlow / Keras</span>
+                <span class="tech-tag">VGG16</span>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">Computer Vision</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-card highlight" onclick="openArchModal('braintumor')">
+                  <span>📐</span> VIEW ARCHITECTURE
+                </button>
+                <a href="https://github.com/anushkashinde7188/Brain_Tumor_Detection_Using_Deep_Learning" target="_blank" rel="noopener noreferrer" class="btn-card">
+                  <span>📂</span> GITHUB REPO ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 04: RUPEEGO DIGITAL WALLET & PAYMENT SYSTEM -->
+          <article class="project-card" data-category="backend fullstack" id="rupeego">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 004 • FINTECH BACKEND</span>
+            </div>
+
+            <div class="project-thumbnail">
+              <span class="project-category-tag">NODE.JS • EXPRESS • MONGODB</span>
+              <img src="assets/images/project_rupeego.svg" alt="RupeeGo Digital Wallet Payment System API Preview" width="800" height="450">
+            </div>
+
+            <div class="project-content">
+              <div class="project-title">
+                <span>RupeeGo — Digital Wallet &amp; Payment API</span>
+                <span style="font-size:1.15rem;">💳</span>
+              </div>
+              <div class="project-role">Backend Developer | FinTech REST API &amp; Docs</div>
+
+              <p class="project-desc">
+                Robust FinTech digital wallet and payment backend built with Node.js, Express.js, and MongoDB. Implements JWT authentication, BcryptJS-hashed 4-digit MPIN verification, dynamic UPI ID generation, P2P transfers, wallet top-ups, utility bill payments, Swagger-UI docs, and a Postman collection.
+              </p>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">JWT</span>
+                <span class="tech-tag">BcryptJS</span>
+                <span class="tech-tag">Swagger</span>
+                <span class="tech-tag">Postman</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-card highlight" onclick="openArchModal('rupeego')">
+                  <span>📐</span> VIEW ARCHITECTURE
+                </button>
+                <a href="https://github.com/anushkashinde7188/payment-system" target="_blank" rel="noopener noreferrer" class="btn-card">
+                  <span>📂</span> GITHUB REPO ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 05: AMERICAN SIGN LANGUAGE DETECTION PLATFORM -->
+          <article class="project-card" data-category="ai" id="asl-detector">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 005 • REAL-TIME CV</span>
+            </div>
+
+            <div class="project-thumbnail" style="display:flex; align-items:center; justify-content:center; background:var(--accent-mint-light);">
+              <div style="text-align:center; padding:30px;">
+                <div style="font-size:3.5rem; margin-bottom:8px;">🤟 📷</div>
+                <div style="font-family:var(--font-display); font-weight:800; font-size:1.5rem;">ASL DETECTION PLATFORM</div>
+                <div style="font-family:var(--font-mono); font-size:0.85rem; color:var(--ink-secondary);">REAL-TIME HAND LANDMARK CLASSIFICATION</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-title">
+                <span>American Sign Language Detection Platform</span>
+                <span style="font-size:1.15rem;">🤟</span>
+              </div>
+              <div class="project-role">Computer Vision &amp; Deep Learning</div>
+
+              <p class="project-desc">
+                Real-time American Sign Language (ASL) detection application that captures hand landmarks and coordinates via camera feed and classifies corresponding ASL characters using a trained deep learning model.
+              </p>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Deep Learning</span>
+                <span class="tech-tag">Computer Vision</span>
+                <span class="tech-tag">Jupyter Notebook</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/anushkashinde7188/American-Sign-Language-Detection-Platform" target="_blank" rel="noopener noreferrer" class="btn-card highlight">
+                  <span>📂</span> GITHUB REPO ↗
+                </a>
+                <button class="btn-card" onclick="window.copyText('https://github.com/anushkashinde7188/American-Sign-Language-Detection-Platform', 'ASL Detection Repo URL')">
+                  <span>📋</span> COPY URL
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 06: CONTACTMANAGER NEXT.JS APP -->
+          <article class="project-card" data-category="fullstack" id="contact-manager">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+              </div>
+              <span>PROJECT // 006 • NEXT.JS + TS</span>
+            </div>
+
+            <div class="project-thumbnail" style="display:flex; align-items:center; justify-content:center; background:var(--accent-yellow-light);">
+              <div style="text-align:center; padding:30px;">
+                <div style="font-size:3.5rem; margin-bottom:8px;">📇 ⚡</div>
+                <div style="font-family:var(--font-display); font-weight:800; font-size:1.5rem;">CONTACT MANAGER APP</div>
+                <div style="font-family:var(--font-mono); font-size:0.85rem; color:var(--ink-secondary);">NEXT.JS APP ROUTER &amp; TYPESCRIPT</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-title">
+                <span>ContactManager — Next.js App Router</span>
+                <span style="font-size:1.15rem;">📇</span>
+              </div>
+              <div class="project-role">Full-Stack Web Developer | Auth &amp; CRUD</div>
+
+              <p class="project-desc">
+                Full-stack Next.js App Router and TypeScript application for managing contacts, featuring structured auth route groups (<code>/login</code>, <code>/register</code>), contact creation and editing routes, and modular UI components.
+              </p>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">App Router</span>
+                <span class="tech-tag">Node.js</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/anushkashinde7188/ContactManager" target="_blank" rel="noopener noreferrer" class="btn-card highlight">
+                  <span>📂</span> GITHUB REPO ↗
+                </a>
+                <button class="btn-card" onclick="window.copyText('https://github.com/anushkashinde7188/ContactManager', 'ContactManager Repo URL')">
+                  <span>📋</span> COPY URL
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE MODAL COMPONENT -->
+    <div class="brutal-modal-backdrop" id="archModalBackdrop" onclick="closeArchModal(event)">
+      <div class="brutal-modal-card" onclick="event.stopPropagation()">
+        <div class="card-header-bar">
+          <div class="window-dots">
+            <span class="window-dot red"></span>
+            <span class="window-dot yellow"></span>
+            <span class="window-dot green"></span>
+          </div>
+          <span id="modalHeaderTitle">SYSTEM ARCHITECTURE BREAKDOWN</span>
+          <button style="background:none; border:none; cursor:pointer; font-weight:bold; font-size:1.1rem;" onclick="closeArchModal()">✕</button>
+        </div>
+
+        <div style="padding:28px;" id="modalBodyContent">
+          <!-- Injected via JavaScript -->
+        </div>
+
+        <div style="padding:16px 28px; background:var(--bg-secondary); border-top:2px solid var(--border-color); text-align:right;">
+          <button class="btn-primary" onclick="closeArchModal()">
+            <span>✔</span> CLOSE INSPECTOR
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Interactive Sticker Tray Overlay -->
+  <div class="sticker-palette-tray" id="stickerPaletteTray" aria-label="Cute Sticker Palette">
+    <span class="sticker-tray-title">STAMP CUTE:</span>
+    <div class="sticker-tray-items" id="stickerTrayItems">
+      <button class="tray-sticker-btn" data-emoji="⭐" title="Star Sticker">⭐</button>
+      <button class="tray-sticker-btn" data-emoji="💖" title="Heart Sticker">💖</button>
+      <button class="tray-sticker-btn" data-emoji="⚡" title="Lightning Sticker">⚡</button>
+      <button class="tray-sticker-btn" data-emoji="☕" title="Coffee/Chai Sticker">☕</button>
+      <button class="tray-sticker-btn" data-emoji="🚀" title="Rocket Sticker">🚀</button>
+      <button class="tray-sticker-btn" data-emoji="✨" title="Sparkle Sticker">✨</button>
+    </div>
+    <button type="button" class="sticker-fab-toggle" id="stickerFabToggle" aria-label="Open sticker palette" aria-expanded="false">✨</button>
+  </div>
+
+  <!-- Swiss Brutalist Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <h3>ANUSHKA SHINDE // AI &amp; DEV</h3>
+          <p>
+            MCA student at K.K. Wagh College of Engineering and Research, Nashik. Focused on building production RAG chatbots, multi-agent AI platforms, and full-stack software.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="system-btn" onclick="window.copyText('anushkashinde1504@gmail.com', 'Email')">
+              <span>📧</span> anushkashinde1504@gmail.com
+            </button>
+            <button class="system-btn" onclick="window.copyText('+917666010247', 'Phone')">
+              <span>📱</span> +91 7666010247
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>PAGES</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">[01] Overview (Home)</a></li>
+            <li><a href="about.html">[02] About &amp; Experience</a></li>
+            <li><a href="projects.html">[03] Projects Lab</a></li>
+            <li><a href="achievements.html">[04] Achievements &amp; Awards</a></li>
+            <li><a href="contact.html">[05] Contact &amp; Connect</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>TECH ARSENAL</h4>
+          <ul class="footer-nav-list">
+            <li><span>• Python &amp; SQL (MySQL / PostgreSQL)</span></li>
+            <li><span>• LangChain, LangGraph &amp; RAG</span></li>
+            <li><span>• FastAPI, Pydantic &amp; AsyncIO</span></li>
+            <li><span>• ChromaDB &amp; Hugging Face</span></li>
+            <li><span>• AWS Cloud, Git &amp; Postman</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>CONNECT</h4>
+          <ul class="footer-nav-list">
+            <li><a href="https://github.com/anushkashinde7188" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/anushkashinde15/" target="_blank" rel="noopener noreferrer">LinkedIn Network ↗</a></li>
+            <li><a href="mailto:anushkashinde1504@gmail.com">Direct Email ↗</a></li>
+            <li><a href="tel:+917666010247">Direct Call ↗</a></li>
+            <li><a href="assets/Anushka_Shinde_Resume.html" target="_blank" rel="noopener noreferrer">Printable Resume ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>
+          <span>© 2026 ANUSHKA SHINDE. CRAFTED WITH SWISS PRECISION &amp; NEO-BRUTALIST LOVE.</span>
+        </div>
+        <div style="display:flex; gap:16px; align-items:center;">
+          <span>NASHIK, MH [20.00°N, 73.78°E]</span>
+          <a href="#" style="text-decoration:underline;">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Architecture Modal Script
+    const ARCH_DATA = {
+      rag: {
+        title: "PRODUCTION RAG CHATBOT — SYSTEM ARCHITECTURE SPEC",
+        content: `
+          <h3 style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; margin-bottom:12px;">Semantic Retrieval &amp; Grounded Generation Flow</h3>
+          <div style="background:var(--bg-secondary); border:2px solid var(--border-color); padding:16px; font-family:var(--font-mono); font-size:0.85rem; line-height:1.6; margin-bottom:18px;">
+            [Documents: .pdf / .md / .txt via PyPDF]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;│<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;▼<br>
+            [LangChain RecursiveCharacterTextSplitter]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [BAAI/bge-m3 Embeddings (1024-dim Hugging Face)]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [ChromaDB Persistence + Deterministic Hashing]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;└── [DeepSeek Chat LLM API] ──► [Streamlit UI + Citations]
+          </div>
+          <h4 style="font-family:var(--font-display); font-weight:700; font-size:1.1rem; margin-bottom:8px;">Engineering Highlights:</h4>
+          <ul style="padding-left:20px; font-size:0.95rem; line-height:1.6;">
+            <li>Idempotent ingestion with deterministic chunk IDs (<code>source:page:chunk_index</code>) prevents duplicate vectors.</li>
+            <li>Embedding model cached via <code>@st.cache_resource</code> for responsive interactive querying on Streamlit.</li>
+            <li>Dual environment secret management supporting local <code>.env</code> and Streamlit Cloud <code>st.secrets</code>.</li>
+          </ul>
+        `
+      },
+      multiagent: {
+        title: "AI MULTI-AGENT RESEARCH SYSTEM — ARCHITECTURE SPEC",
+        content: `
+          <h3 style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; margin-bottom:12px;">6-Agent LangGraph Orchestration Pipeline</h3>
+          <div style="background:var(--bg-secondary); border:2px solid var(--border-color); padding:16px; font-family:var(--font-mono); font-size:0.85rem; line-height:1.6; margin-bottom:18px;">
+            [Streamlit Glassmorphic UI] ◄──(SSE Stream)──► [FastAPI + AsyncIO + Pydantic]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;│<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;▼<br>
+            [LangGraph StateGraph Supervisor]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [Planner Agent] ──► Decomposes topic into search objectives<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [Research Agent] ──► Tavily Search API + BeautifulSoup Scraper<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [Analyzer &amp; Writer] ──► OpenRouter LLM + Source Citations<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;└── [Reviewer Agent] ──► Scores (1–10) &amp; triggers revision loop
+          </div>
+          <h4 style="font-family:var(--font-display); font-weight:700; font-size:1.1rem; margin-bottom:8px;">Production Features:</h4>
+          <ul style="padding-left:20px; font-size:0.95rem; line-height:1.6;">
+            <li>SQLite-backed research history persistence with Markdown (<code>.md</code>) and ReportLab PDF export.</li>
+            <li>Strict Pydantic BaseSettings &amp; request/response schema validation across FastAPI endpoints.</li>
+            <li>Pytest coverage for agent nodes, graph runner, export services, and API routes.</li>
+          </ul>
+        `
+      },
+      braintumor: {
+        title: "BRAIN TUMOR DETECTION (MRI) — ARCHITECTURE SPEC",
+        content: `
+          <h3 style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; margin-bottom:12px;">Transfer Learning &amp; Flask Clinical Dashboard</h3>
+          <div style="background:var(--bg-secondary); border:2px solid var(--border-color); padding:16px; font-family:var(--font-mono); font-size:0.85rem; line-height:1.6; margin-bottom:18px;">
+            [MRI Scan Upload (Flask Web UI)]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;│ (Preprocessing &amp; Normalization)<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;▼<br>
+            [TensorFlow / Keras VGG16 Backbone (Fine-tuned Block 5)]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;└──► [4-Class Softmax: Glioma | Meningioma | Pituitary | No Tumor]
+          </div>
+          <h4 style="font-family:var(--font-display); font-weight:700; font-size:1.1rem; margin-bottom:8px;">Evaluation &amp; Performance:</h4>
+          <ul style="padding-left:20px; font-size:0.95rem; line-height:1.6;">
+            <li>Sub-100ms inference latency per MRI slice with multi-class ROC-AUC &gt; 0.98 across 1,600 test scans.</li>
+            <li>Interactive Flask dashboard with preset benchmark scans, probability bars, and printable clinical summary.</li>
+          </ul>
+        `
+      },
+      rupeego: {
+        title: "RUPEEGO PAYMENT SYSTEM — BACKEND ARCHITECTURE SPEC",
+        content: `
+          <h3 style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; margin-bottom:12px;">FinTech Wallet &amp; Transaction API Flow</h3>
+          <div style="background:var(--bg-secondary); border:2px solid var(--border-color); padding:16px; font-family:var(--font-mono); font-size:0.85rem; line-height:1.6; margin-bottom:18px;">
+            [Client / Swagger-UI / Postman Collection]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;│ (Bearer JWT + 4-Digit BcryptJS MPIN)<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;▼<br>
+            [Node.js + Express.js REST API]<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [/api/auth] ──► Register, Login, Auto UPI ID, MPIN Setup<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;├── [/api/transactions] ──► P2P Send (Phone/UPI) &amp; History<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;└── [/api/wallet] ──► Top-up &amp; Utility Bill Pay ──► [MongoDB / Mongoose]
+          </div>
+          <h4 style="font-family:var(--font-display); font-weight:700; font-size:1.1rem; margin-bottom:8px;">Security &amp; Testing Highlights:</h4>
+          <ul style="padding-left:20px; font-size:0.95rem; line-height:1.6;">
+            <li>Password and 4-digit MPIN hashing with BcryptJS plus stateless JWT route protection.</li>
+            <li>Auto-generated Swagger-UI endpoint documentation and Postman environment auto-token scripting.</li>
+          </ul>
+        `
+      }
+    };
+
+    function openArchModal(key) {
+      const data = ARCH_DATA[key];
+      if (!data) return;
+      document.getElementById('modalHeaderTitle').textContent = data.title;
+      document.getElementById('modalBodyContent').innerHTML = data.content;
+      document.getElementById('archModalBackdrop').classList.add('open');
+    }
+
+    function closeArchModal(e) {
+      if (e && e.target !== document.getElementById('archModalBackdrop') && e.type !== 'click') return;
+      document.getElementById('archModalBackdrop').classList.remove('open');
+    }
+  </script>
+</body>
+</html>
